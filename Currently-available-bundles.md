@@ -1,5 +1,3 @@
-# Currently available bundles
-
 ## [~~Bundle Stars~~ Your Favorite CS:GO Team](https://www.fanatical.com/)
 
 BUNDLE | SG CHARTS | DATE ADDED | DATE ENDING | PRICE | GAMES PER TIER
