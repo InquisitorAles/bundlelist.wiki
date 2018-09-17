@@ -1,9 +1,3 @@
-Looking for best current deals for Steam games? Welcome to the new master list of ongoing bundles, you can find everything you need here! With help of this awesome community, I'm trying to systematize everything in one place and provide info about best available bundles. Trying to do my best, but considering that some bundle sites (for god knows what reasons) are constantly changing end dates of their bundles, sometimes it's hard to follow and update list quickly, so if you'll find expired bundles in list, just write a comment here and I'll remove expired bundle from the list I also appreciate if you'll help me and bump this thread whenever new bundle appear or old ones receive updates - but be aware that my local time is UTC +03:00 and unfortunately I can't be always online, I need to sleep and work like other people do (well, most of them). And don't forget to thank bundle threads creators, they're doing for this community much more than I do, creating detailed charts for every bundle and maintaining popular threads like about HB bundles with 200+ posts is not an easy task, believe me. Thanks for your interest and good luck in finding the best deals for you!
-
-
-
----
-
 # Currently available bundles
 
 ## [~~Bundle Stars~~ Your Favorite CS:GO Team](https://www.fanatical.com/)
@@ -113,6 +107,3 @@ BUNDLE | SG CHARTS | DATE ADDED | DATE ENDING | PRICE | GAMES PER TIER
 ---
 
 ## Wondering what games you already own from each bundle? There's an extension/ UserScript for that - [check it out](https://www.steamgifts.com/discussion/riOvr/userscript-rachart-enhancer-0277-bugfixes-works-with-all-rachart-compatible-posts)
-
-This thread contains a Wiki visible with the [GHWSGI userscript](https://www.steamgifts.com/discussion/fVwFM/). If you prefer to see it directly on GitHub instead, [click here](https://github.com/InquisitorAles/bundlelist/wiki).
-[](wiki-gh/InquisitorAles/bundlelist/wiki)
